@@ -1,0 +1,45 @@
+body {
+ font-family: "Bokor", system-ui;
+ text-align: center;
+ background-color: #F9D2BA;
+}
+
+.choices button {
+	display: block;
+	text-align: center;
+	
+	font-family: "Bokor", system-ui;
+	padding: 16px 64px;
+	margin: 24px;
+	margin-inline: auto;
+	background: #BBD5DA;
+	border: transparent;
+	border-radius: 999px;
+
+}
+
+.choices button:hover {
+	background: #E3F2FD;
+}
+
+.next {
+	text-align: center;
+	
+	font-family: "Bokor", system-ui;
+	padding: 8px 20px;
+	margin: 24px;
+	margin-inline: auto;
+	background: #946D6D;
+	color: white;
+	border: transparent;
+	border-radius: 999px;
+
+}
+
+.next:hover {
+	background: #BD4444;
+}
+
+.result {
+	font-size: 30px;
+}
